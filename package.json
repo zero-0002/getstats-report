@@ -8,11 +8,20 @@
     "getstats-report": "dist/cli.js"
   },
   "scripts": {
-    "build": "tsc",
-    "start": "node --loader ts-node/esm src/cli.ts"
+    "build": "node init && tsc",
+    "start": "node init && node --loader ts-node/esm src/cli.ts",
+    "preinstall": "node dist/setup.js"
   },
-  "keywords": ["webrtc", "getstats", "report", "markdown", "diagnostics"],
+  "keywords": [
+    "webrtc",
+    "getstats",
+    "report",
+    "markdown",
+    "diagnostics"
+  ],
   "devDependencies": {
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "typescript": "^5.4.0"
   }
 }
