@@ -9,8 +9,7 @@
   },
   "scripts": {
     "build": "node init && tsc",
-    "start": "node init && node --loader ts-node/esm src/cli.ts",
-    "preinstall": "node dist/setup.js"
+    "start": "node init && node --loader ts-node/esm src/cli.ts"
   },
   "keywords": [
     "webrtc",
